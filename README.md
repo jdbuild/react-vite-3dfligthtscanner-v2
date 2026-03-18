@@ -1,6 +1,6 @@
-# Codex Generated Flight Tracker
+# Generated Flight Tracker
 
-A GitHub-ready 3D flight tracking web app built with React, Vite, Three.js, and OpenSky data.
+Codex-CLi generated A GitHub-ready 3D flight tracking web app built with React, Vite, Three.js, and OpenSky data.
 
 ## Overview
 
